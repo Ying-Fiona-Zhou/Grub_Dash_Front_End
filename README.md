@@ -1,57 +1,84 @@
-# GrubDash Front-End
+# Grub_Dash_Front_End
 
-GrubDash is a fictional food delivery platform that allows users to order food online. This project serves as the front-end component for the GrubDash application.
+A React front-end for a fictional food delivery app, adapted for personal learning and practice.
+
+* Repo: [https://github.com/Ying-Fiona-Zhou/Grub\_Dash\_Front\_End](https://github.com/Ying-Fiona-Zhou/Grub_Dash_Front_End)
 
 ## Table of Contents
-- [Features](#features)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Running the App](#running-the-app)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
+
+* [Features](#features)
+* [Prerequisites](#prerequisites)
+* [Installation](#installation)
+* [Environment Variables (important)](#environment-variables-important)
+* [Running the App](#running-the-app)
+* [Production Build](#production-build)
+* [Project Structure](#project-structure)
+* [Contributing](#contributing)
+* [Attribution & License](#attribution--license)
 
 ## Features
-- **Food Ordering**: Users can browse food items, add them to the cart, and place orders.
-- **Responsive Design**: Works seamlessly across devices (desktop, tablet, mobile).
-- **API Integration**: Uses a RESTful API to manage and retrieve data.
-  
+
+* Browse items, add to cart, and place orders (UI only).
+* Responsive layout.
+* REST API integration via a configurable base URL.
+
+## Prerequisites
+
+* **Node.js ≥ 18** (older `react-scripts` can use Node 16).
+* Recommended: **`react-scripts@5.0.1`**.
+
 ## Installation
 
-To set up the project locally, follow these steps:
-
-1. **Fork/Clone the Repository**  
-   ```
-   git clone https://github.com/Thinkful-Ed/starter-grub-dash-front-end.git
-   ```
-
-2. **Install Dependencies**  
-   Navigate to the project directory and run:
-   ```
-   npm install
-   ```
-
-## Configuration
-
-The application expects an environment variable for the API base URL:
-- `API_BASE_URL`: Set this to the URL of your back-end server. If not set, the app defaults to `http://localhost:5000`.
-
-You can create a `.env` file to set the variable locally:
+```bash
+git clone https://github.com/Ying-Fiona-Zhou/Grub_Dash_Front_End.git
+cd Grub_Dash_Front_End
+npm install
 ```
-API_BASE_URL=http://your-api-url-here
+
+## Environment Variables (important)
+
+Create a `.env` file in the project root (Create React App only injects variables starting with `REACT_APP_`):
+
+```env
+REACT_APP_API_BASE_URL=http://localhost:5000
 ```
+
+> Restart `npm start` after editing `.env`.
 
 ## Running the App
 
-To start the app in development mode, use:
-```
+```bash
 npm start
 ```
-This will run the app on [http://localhost:3000](http://localhost:3000).
+
+Dev server at [http://localhost:3000](http://localhost:3000).
+
+## Production Build
+
+```bash
+npm run build
+npx serve -s build
+```
 
 ## Project Structure
 
-- **`/public`**: Static files like HTML and images.
-- **`/src`**: Source code, including React components, styles, and utility files.
-- **`/src/components`**: Contains reusable UI components.
-- **`/src/utils`**: Helper functions and utilities.
+```
+public/           # static assets incl. index.html
+src/              # React source
+  components/     # reusable UI components
+  utils/          # helper functions
+```
+
+## Contributing
+
+PRs and issues are welcome (docs, accessibility, tests). Please keep upstream attribution.
+
+## Attribution & License
+
+Adapted from:
+
+* Original template: [https://github.com/Thinkful-Ed/starter-grub-dash-front-end](https://github.com/Thinkful-Ed/starter-grub-dash-front-end)
+
+Upstream code remains under its **original license** (see upstream LICENSE).
+Your modifications in this repo are provided under the **same license**, unless otherwise noted.
+**Credit:** Adapted and maintained by **Ying Zhou (Ying-Fiona-Zhou)**.
